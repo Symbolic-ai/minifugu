@@ -6,6 +6,7 @@ mod persistence;
 mod query;
 mod store;
 mod text;
+mod text_stats;
 mod vector;
 
 use axum::{
