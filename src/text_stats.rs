@@ -1,7 +1,7 @@
 //! Small text statistics used for diagnostics.
 //! [TEST] SYM-10093: test change for the watcher resume across a push.
 
-/// Word and line counts for one text.
+/// Word and line counts for one text, from one pass.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub(crate) struct TextStats {
     pub words: usize,
