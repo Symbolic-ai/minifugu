@@ -27,6 +27,9 @@ pub(crate) fn text_stats(text: &str) -> TextStats {
 /// The average word length, rounded down.
 pub(crate) fn average_word_len(text: &str) -> usize {
     let stats = text_stats(text);
+    if stats.words == 0 {
+        return 0;
+    }
     let total: usize = text.split_whitespace().map(str::len).sum();
     total / stats.words
 }
