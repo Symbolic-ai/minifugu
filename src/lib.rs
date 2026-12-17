@@ -4,6 +4,7 @@ mod embedding;
 mod highlight;
 mod persistence;
 mod query;
+mod snippet;
 mod store;
 mod text;
 mod vector;
